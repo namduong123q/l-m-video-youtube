@@ -1,0 +1,6 @@
+{
+  "name": "CineCanvas — Xưởng Làm Phim AI Miễn Phí",
+  "description": "Ứng dụng tạo kịch bản, bảng phân cảnh hoạt hình, lồng tiếng AI và xuất phim video hoàn chỉnh miễn phí ngay trên trình duyệt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
