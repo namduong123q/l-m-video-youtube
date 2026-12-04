@@ -26,7 +26,7 @@ if not exist "node_modules" (
 )
 
 echo Dang khoi dong server o http://localhost:3000 ...
-start "" http://localhost:3000
+start /min cmd /c "timeout /t 5 /nobreak >nul & start http://localhost:3000"
 call npm run dev
 
 pause
